@@ -1,0 +1,7 @@
+First, We set up IOT part using Arduino framework. We can Arduino IDE or VS Code(with Platform io extension) for this. 
+
+Important Libraries :
+	1. MQTT : we need to include Mqtt library to connect ESP32 to GCP using MQTT protocol.
+        2. Adafruit BME680 library to connect temperature sensor to our ESP32. BME680 sensor track the temperature and sends to ESP32
+
+
